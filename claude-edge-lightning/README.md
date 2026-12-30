@@ -91,8 +91,7 @@ class EdgeLightningDelegate: NSObject, NSApplicationDelegate {
             contentRect: frame,
             styleMask: .borderless,
             backing: .buffered,
-            defer: false,
-            screen: screen
+            defer: false
         )
         win.level = .screenSaver
         win.isOpaque = false
